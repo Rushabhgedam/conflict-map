@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-military-900: #0a0f12;
+  --color-military-800: #141c22;
+  --color-military-700: #1d2932;
+  --color-accent-red: #ff3333;
+  --color-accent-orange: #ff8800;
+  --color-accent-yellow: #ffcc00;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-military-900);
+  color: #e2e8f0;
+  overflow: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+}
